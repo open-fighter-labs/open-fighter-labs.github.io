@@ -5,7 +5,7 @@ const url = new URL('play/index.html?mode=story', process.argv[2] || 'http://127
 async function run() {
   const browser = await chromium.launch({
     executablePath: process.env.CHROMIUM || '/usr/bin/chromium',
-    args: ['--no-proxy-server', '--disable-dev-shm-usage'],
+    args: ['--disable-dev-shm-usage'],
   });
   try {
     const p = await browser.newPage({ viewport: { width: 1280, height: 800 } });

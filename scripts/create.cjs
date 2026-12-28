@@ -6,7 +6,7 @@ const save = process.env.SAVE_REVIEW;
 (async () => {
   const browser = await chromium.launch({
     executablePath: process.env.CHROMIUM || '/usr/bin/chromium',
-    args: ['--no-proxy-server', '--disable-dev-shm-usage'],
+    args: ['--disable-dev-shm-usage'],
   });
   try {
     for (const width of [1440, 390, 768, 320]) {

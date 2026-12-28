@@ -4,7 +4,7 @@ const url = process.argv[2] || 'http://127.0.0.1:3000/';
 async function run() {
   const browser = await chromium.launch({
     executablePath: process.env.CHROMIUM || '/usr/bin/chromium',
-    args: ['--no-proxy-server', '--disable-dev-shm-usage'],
+    args: ['--disable-dev-shm-usage'],
   });
   const errors = [];
   try {
@@ -107,6 +107,8 @@ async function run() {
         await tab.click('.lumi');
         await tab.waitForSelector('#profile[open]');
         await tab.click('#choose');
+        // The start button is in the initial HTML. Fighter tiles appear once the roster is ready.
+        await tab.waitForSelector('#grid .tile');
         await tab.waitForSelector('#start');
         assert(await tab.evaluate('roster[selected[0]].id==="lumi"'));
         if (width === 390) {
