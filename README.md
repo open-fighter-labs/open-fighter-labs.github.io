@@ -14,6 +14,12 @@ Open **Create with AI** on the homepage. The prompt builders work locally. Visit
 
 The draft conversion follows Story Director’s two-player browser format and assigns the roster kits in the same order as its draft compiler. Run its review and text duel commands against a downloaded sample after changing the draft structure.
 
+## Proving Grounds
+
+Open `#proving-grounds` to review three uncut rounds from Arin’s CPU level 8 run and Tavi’s throw comparison. The six-fighter report records one round per fighter before Tavi’s repair. The two ten-fight benchmarks are separate tests. The original author field in each desktop pack is preserved so the six file hashes match the archived benchmark.
+
+Keep the four MP4s and two fighter ZIPs in the separate `grounds-v1` GitHub release. Stage all six files from `public/grounds` before deploying this version. The workflow verifies the downloads against `public/grounds/checksums.json`. For an offline review, place the matching files in that folder and skip the release download.
+
 ## Review locally
 
 Use Node 24 and Python 3. Clone the source and restore the separately tracked game files. If you have the complete review ZIP, extract it and skip to the verification step.
@@ -23,6 +29,7 @@ git clone --single-branch https://github.com/open-fighter-labs/open-fighter-labs
 cd open-fighter-labs.github.io
 git fetch --depth=1 origin media/open-door-v1
 git worktree add --detach ../open-door-media 8e748e663d6cc25c25db1ad641e631df52a2017b
+gh release download grounds-v1 --dir public/grounds --pattern '*.mp4' --pattern '*.zip'
 node scripts/restore.mjs ../open-door-media
 ```
 
@@ -46,6 +53,7 @@ The launch page reads the small catalog in `public/fighters.js`. It loads the ga
 With Chromium and playwright-core 1.66.1 available to Node, run the following against the local server. Set CHROMIUM to change the browser executable. The checks use a real browser match and accelerated simulation. The separate ending test supplies both winner fixtures to verify the films and result downloads.
 
 ```sh
+node scripts/grounds.cjs http://127.0.0.1:8765/
 node scripts/review.cjs http://127.0.0.1:8765/
 node scripts/endings.cjs http://127.0.0.1:8765/
 node scripts/create.cjs http://127.0.0.1:8765/

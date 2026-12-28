@@ -1,0 +1,43 @@
+{
+  "format": "fightcheck-scan/1",
+  "version": "0.1.0",
+  "summary": {
+    "warn": 1
+  },
+  "fighters": [
+    {
+      "folder": "od_arin",
+      "errors": [],
+      "warnings": [
+        "od_arin.cmd:106 test P2Dist range in MUGEN 1.1. Consider explicit bounds",
+        "od_arin.cns:91 state 180 has no controllers. Review for MUGEN 1.1"
+      ],
+      "runtime": {
+        "status": "untested"
+      },
+      "files": {
+        "od_arin.air": "61f569dd8592253ab45f664c819109e7c7c9b70cd689be02be669f2fd28b9a6e",
+        "od_arin.cmd": "e3f2d27a56f00f46ea5ed09bb7d6f21de6f1cd466edf66597a054c6d8b945552",
+        "od_arin.cns": "924f54357bd52cf1ac47e32f857ac8d7fff78474ddf291c7646b533a0b746f77",
+        "od_arin.def": "c4aba2d243e75fd5b36717a04544a73ffbde85ebe107ad08985de913c19fcd76",
+        "od_arin.sff": "0c5691ca2611012f5c4ecff2472beb7d6d81f647276bbc15f52cf031019cf41d",
+        "od_arin.snd": "577af7596bdf0e5cdc26cc6c8575af7336d05a76313bebbe73d2aca5c56ba6ea"
+      },
+      "buildSha256": "84c454c1a045f2308284bc7a4a899c5504445ff29e0c7560c0a092d175be94e6",
+      "definition": "od_arin.def",
+      "name": "od_arin",
+      "displayname": "Arin Vale",
+      "engineProvided": "common1.cns",
+      "sprites": {
+        "total": 534,
+        "required": 63,
+        "throw": 11,
+        "missing": []
+      },
+      "actions": 93,
+      "referencedSprites": 415,
+      "missingReferences": [],
+      "status": "warn"
+    }
+  ]
+}

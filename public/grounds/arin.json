@@ -1,0 +1,451 @@
+{
+  "format": "kfm-benchmark/1",
+  "profile": {
+    "format": "fighter-profile/1",
+    "id": "arin",
+    "folder": "od_arin",
+    "engineName": "od_arin",
+    "name": "Arin Vale",
+    "style": "Pressure boxing",
+    "combo": "high",
+    "powerUp": "high",
+    "comboTarget": 12,
+    "special": "Exit Rush",
+    "specialStates": [
+      1000
+    ],
+    "powerName": "Second Wind",
+    "powerStates": [
+      3000
+    ],
+    "poweredStates": [
+      3100
+    ]
+  },
+  "settings": {
+    "opponent": "Kung Fu Man",
+    "aiLevel": 8,
+    "rounds": 10,
+    "seconds": 99,
+    "stage": "stages/stage0.def"
+  },
+  "sprites": {
+    "required": 63,
+    "throw": 11,
+    "missing": []
+  },
+  "fighterFiles": {
+    "od_arin.air": "61f569dd8592253ab45f664c819109e7c7c9b70cd689be02be669f2fd28b9a6e",
+    "od_arin.cmd": "e3f2d27a56f00f46ea5ed09bb7d6f21de6f1cd466edf66597a054c6d8b945552",
+    "od_arin.cns": "924f54357bd52cf1ac47e32f857ac8d7fff78474ddf291c7646b533a0b746f77",
+    "od_arin.def": "c4aba2d243e75fd5b36717a04544a73ffbde85ebe107ad08985de913c19fcd76",
+    "od_arin.sff": "0c5691ca2611012f5c4ecff2472beb7d6d81f647276bbc15f52cf031019cf41d",
+    "od_arin.snd": "577af7596bdf0e5cdc26cc6c8575af7336d05a76313bebbe73d2aca5c56ba6ea"
+  },
+  "opponentFiles": {
+    "ending.def": "a20eef6761aa419c989d06a19af790c48d96e56d28f115674353fd11c6b4f479",
+    "ending.sff": "abd3b10e42d3518a86c214ee38a394c8e2f08984e165387c47fa7a1153a37484",
+    "intro.def": "44172e5aa8612ffd485b8d04236339fd70b2eab480075d5937eac448bc91713e",
+    "intro.sff": "ea90366a6f85fd60e4940de3c37636c7b4c80a96c61e72edd02fd07e0d18229d",
+    "kfm.air": "749c13eca8c6c550884df992615a12b9a694f42874410d470a3bcd8a4ee54a39",
+    "kfm.cmd": "2c4a52e3f425d6a1a4303a44405ac060f3c122f1a4a1a5447d3dc95ee3adb88b",
+    "kfm.cns": "13aa62f6b6febab4fd02b58b5316ac080bca236c629519f25756dc8b6740a1a5",
+    "kfm.def": "8f38b34cd5a564fdf29e9212fca074c71aff6dfe80d50ed68cc6e6dfb0b56ed5",
+    "kfm.sff": "d838a37e81ad32969799d18e00fda239441727b29b80c05970550ab546ddcca0",
+    "kfm.snd": "daae16a39cc22b5eaf7b40c09a20076ee2278c1fb34ab40af4caa3f3b4db669a",
+    "movelist.dat": "2f7d3dc2fd50bde1826158333a2a357cf880dff5986cad3280ad1b83e986aefc",
+    "readme.txt": "f084aa6ec127804568fb0f409fbfd1bc5ab71aaa448283dbaf732f42e86301ac"
+  },
+  "runtime": {
+    "Ikemen_GO_Linux": "997da5ce561ac24c6eef2e9c87cfc2502c508fe5b5631d1dda0173e66c043c0f",
+    "stages/stage0.def": "219d46e2670943ab9e696c5215b782364a330111387852967f863212e8b88cb0",
+    "stages/stage0.sff": "1073f2b4d22f34436fec9e90847b81109a270780a906054211f9a9acc144514c",
+    "external/script/debug.lua": "44653ffccb8513042443643f19de0aade81a31678ce2284473c23165a97901e5",
+    "save/config.ini": "b80f742ed523641153388bc1c0809985519be44547a7aeba7b4cccb8a4d908d0"
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "side": 1,
+      "players": [
+        "od_arin",
+        "Kung Fu Man"
+      ],
+      "ai": [
+        8,
+        8
+      ],
+      "life": [
+        257,
+        0
+      ],
+      "lifeMax": [
+        1000,
+        1000
+      ],
+      "outcome": "win",
+      "finish": "KO",
+      "ticks": 2326,
+      "seconds": 38.77,
+      "maxCombo": 12,
+      "peakPower": 3000,
+      "blocks": 0,
+      "recoveries": 6,
+      "specials": 3,
+      "powerUps": 1,
+      "poweredMoves": 0,
+      "specialConnections": 3,
+      "poweredConnections": 0,
+      "logSha256": "ae8f022e0271d2bc0da5c314f943167acb95fc948e8dccdf4d1bfe5cc6aad8aa",
+      "traceSha256": "141636b5e10ace6f4926091805171102d2be9ed4b2de6140ec6f92a9eeb25b5b"
+    },
+    {
+      "round": 2,
+      "side": 2,
+      "players": [
+        "Kung Fu Man",
+        "od_arin"
+      ],
+      "ai": [
+        8,
+        8
+      ],
+      "life": [
+        603,
+        0
+      ],
+      "lifeMax": [
+        1000,
+        1000
+      ],
+      "outcome": "loss",
+      "finish": "KO",
+      "ticks": 2419,
+      "seconds": 40.32,
+      "maxCombo": 5,
+      "peakPower": 2839,
+      "blocks": 4,
+      "recoveries": 9,
+      "specials": 3,
+      "powerUps": 0,
+      "poweredMoves": 0,
+      "specialConnections": 1,
+      "poweredConnections": 0,
+      "logSha256": "d98ef7d743cfd58e649a816aa68f76d50e8884e95be880be8a4951f9bf1b92cb",
+      "traceSha256": "846bcc0b54d64532896712e34a1b4cf2736dbd9ee432dc1ea7423a72670906af"
+    },
+    {
+      "round": 3,
+      "side": 1,
+      "players": [
+        "od_arin",
+        "Kung Fu Man"
+      ],
+      "ai": [
+        8,
+        8
+      ],
+      "life": [
+        228,
+        0
+      ],
+      "lifeMax": [
+        1000,
+        1000
+      ],
+      "outcome": "win",
+      "finish": "KO",
+      "ticks": 2583,
+      "seconds": 43.05,
+      "maxCombo": 12,
+      "peakPower": 3000,
+      "blocks": 0,
+      "recoveries": 6,
+      "specials": 10,
+      "powerUps": 1,
+      "poweredMoves": 1,
+      "specialConnections": 3,
+      "poweredConnections": 0,
+      "logSha256": "7b4280dadeecb39cc68f36536d87971a4354821bb7387f7e832ba3ad25656f3e",
+      "traceSha256": "d6678bf2ed541621c86292180e150b4c90495eafdc06e3e68746fae5b1dbf979"
+    },
+    {
+      "round": 4,
+      "side": 2,
+      "players": [
+        "Kung Fu Man",
+        "od_arin"
+      ],
+      "ai": [
+        8,
+        8
+      ],
+      "life": [
+        506,
+        0
+      ],
+      "lifeMax": [
+        1000,
+        1000
+      ],
+      "outcome": "loss",
+      "finish": "KO",
+      "ticks": 1779,
+      "seconds": 29.65,
+      "maxCombo": 12,
+      "peakPower": 2760,
+      "blocks": 0,
+      "recoveries": 5,
+      "specials": 2,
+      "powerUps": 0,
+      "poweredMoves": 0,
+      "specialConnections": 1,
+      "poweredConnections": 0,
+      "logSha256": "8cdd08b142ce8758df10b18fb6721e536edbcdf1fdd099896fea8cc39caa1a0c",
+      "traceSha256": "10bdca3f46f152b8392eadd66e46bf44c37e6c4c852541944985cfd519a7952d"
+    },
+    {
+      "round": 5,
+      "side": 1,
+      "players": [
+        "od_arin",
+        "Kung Fu Man"
+      ],
+      "ai": [
+        8,
+        8
+      ],
+      "life": [
+        0,
+        192
+      ],
+      "lifeMax": [
+        1000,
+        1000
+      ],
+      "outcome": "loss",
+      "finish": "KO",
+      "ticks": 2737,
+      "seconds": 45.62,
+      "maxCombo": 12,
+      "peakPower": 3000,
+      "blocks": 12,
+      "recoveries": 9,
+      "specials": 1,
+      "powerUps": 1,
+      "poweredMoves": 1,
+      "specialConnections": 1,
+      "poweredConnections": 0,
+      "logSha256": "b1e5b3a47da302021d69003d078c5140de03ca12ab13dc3f669521985b3f54b5",
+      "traceSha256": "f101ae44fe73b50af5dd20cd289260e7c5b945adeaa2b9118253b956a33fb0ce"
+    },
+    {
+      "round": 6,
+      "side": 2,
+      "players": [
+        "Kung Fu Man",
+        "od_arin"
+      ],
+      "ai": [
+        8,
+        8
+      ],
+      "life": [
+        0,
+        990
+      ],
+      "lifeMax": [
+        1000,
+        1000
+      ],
+      "outcome": "win",
+      "finish": "KO",
+      "ticks": 1959,
+      "seconds": 32.65,
+      "maxCombo": 12,
+      "peakPower": 3000,
+      "blocks": 4,
+      "recoveries": 0,
+      "specials": 4,
+      "powerUps": 1,
+      "poweredMoves": 1,
+      "specialConnections": 4,
+      "poweredConnections": 1,
+      "logSha256": "8f211dac7449d20c7e91aaa53d49c4f25fbf01303cd5b6e4cbf34f9441d3f8f6",
+      "traceSha256": "7dec94c52098b18439b01641e5d2c636244775182992717efd0fbbb0c96b4623"
+    },
+    {
+      "round": 7,
+      "side": 1,
+      "players": [
+        "od_arin",
+        "Kung Fu Man"
+      ],
+      "ai": [
+        8,
+        8
+      ],
+      "life": [
+        0,
+        424
+      ],
+      "lifeMax": [
+        1000,
+        1000
+      ],
+      "outcome": "loss",
+      "finish": "KO",
+      "ticks": 2717,
+      "seconds": 45.28,
+      "maxCombo": 2,
+      "peakPower": 3000,
+      "blocks": 3,
+      "recoveries": 8,
+      "specials": 3,
+      "powerUps": 1,
+      "poweredMoves": 1,
+      "specialConnections": 2,
+      "poweredConnections": 0,
+      "logSha256": "5652f4a4fdcec16f2405b191ff171db3e1ea282c56826f8701c6106b0e3471d4",
+      "traceSha256": "73bb7ef29df5c716d210e5e2fbd99764de9ea533fef9cd7533183262283f1e89"
+    },
+    {
+      "round": 8,
+      "side": 2,
+      "players": [
+        "Kung Fu Man",
+        "od_arin"
+      ],
+      "ai": [
+        8,
+        8
+      ],
+      "life": [
+        0,
+        126
+      ],
+      "lifeMax": [
+        1000,
+        1000
+      ],
+      "outcome": "win",
+      "finish": "KO",
+      "ticks": 2976,
+      "seconds": 49.6,
+      "maxCombo": 12,
+      "peakPower": 3000,
+      "blocks": 4,
+      "recoveries": 10,
+      "specials": 5,
+      "powerUps": 1,
+      "poweredMoves": 1,
+      "specialConnections": 3,
+      "poweredConnections": 1,
+      "logSha256": "d7829c866f00380c66ae944c245997ff2896b8a66e9f1070969ce455062ddbc1",
+      "traceSha256": "05be807fae583e9eab781498c13cd56f8d4e9834b6d4bd88258b0d51a84f8e0a"
+    },
+    {
+      "round": 9,
+      "side": 1,
+      "players": [
+        "od_arin",
+        "Kung Fu Man"
+      ],
+      "ai": [
+        8,
+        8
+      ],
+      "life": [
+        589,
+        0
+      ],
+      "lifeMax": [
+        1000,
+        1000
+      ],
+      "outcome": "win",
+      "finish": "KO",
+      "ticks": 2267,
+      "seconds": 37.78,
+      "maxCombo": 16,
+      "peakPower": 3000,
+      "blocks": 0,
+      "recoveries": 5,
+      "specials": 4,
+      "powerUps": 1,
+      "poweredMoves": 1,
+      "specialConnections": 2,
+      "poweredConnections": 1,
+      "logSha256": "f3dc0fdead9f8e8b6d3e211e03d9f14c2cae3a805dcb7f33c00bc9e4d549e433",
+      "traceSha256": "40f5d850dc19d0b55b25bc4fb61a811adbc710708de585446185bed90b61e6b3"
+    },
+    {
+      "round": 10,
+      "side": 2,
+      "players": [
+        "Kung Fu Man",
+        "od_arin"
+      ],
+      "ai": [
+        8,
+        8
+      ],
+      "life": [
+        0,
+        781
+      ],
+      "lifeMax": [
+        1000,
+        1000
+      ],
+      "outcome": "win",
+      "finish": "KO",
+      "ticks": 1571,
+      "seconds": 26.18,
+      "maxCombo": 13,
+      "peakPower": 3000,
+      "blocks": 0,
+      "recoveries": 1,
+      "specials": 2,
+      "powerUps": 1,
+      "poweredMoves": 1,
+      "specialConnections": 1,
+      "poweredConnections": 1,
+      "logSha256": "217d3f4a9b02418078d80698e39080bc48c2a2e9c2ad3d4978651e7e5690058a",
+      "traceSha256": "f2b3eaef6c259fa52671e14bac31a014a79fecd85f2999cbe379697e83bbbf5d"
+    }
+  ],
+  "summary": {
+    "blocks": 27,
+    "recoveries": 59,
+    "specials": 37,
+    "powerUps": 8,
+    "poweredMoves": 7,
+    "specialConnections": 21,
+    "poweredConnections": 4,
+    "wins": 6,
+    "losses": 4,
+    "draws": 0,
+    "winsBySide": [
+      3,
+      3
+    ],
+    "maxCombo": 16,
+    "comboTargetRounds": 8,
+    "meanSeconds": 38.89
+  },
+  "observed": {
+    "sprites": true,
+    "combo": true,
+    "guard": true,
+    "recovery": true,
+    "special": true,
+    "powerUp": true,
+    "poweredMove": true
+  },
+  "warnings": [
+    "WARNING: Kung Fu Man's state 1027 in kfm.cns, line 1476: Unknown state controller parameter(s): x, y",
+    "WARNING: Kung Fu Man's state 1027 in kfm.cns, line 1476: Unknown state controller parameter(s): y, x"
+  ],
+  "review": "manual-review-required"
+}

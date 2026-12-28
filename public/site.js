@@ -101,3 +101,30 @@ for (const [index, f] of fighters.entries()) {
 }
 $('.cycle button:first-child').onclick = () => showFighter(active - 1);
 $('.cycle button:last-child').onclick = () => showFighter(active + 1);
+
+const replay = $('#replay');
+const clips = document.querySelectorAll('#replays button');
+for (const clip of clips) {
+  clip.addEventListener('click', () => {
+    const file = 'grounds/' + clip.dataset.clip;
+    for (const item of clips) item.setAttribute('aria-pressed', String(item === clip));
+    replay.poster = file + '.jpg';
+    replay.src = file + '.mp4';
+    replay.setAttribute('aria-label', clip.innerText.replace(/\s+/g, ' '));
+    $('#replay-download').href = replay.src;
+    $('#replay-info').textContent = clip.dataset.note;
+    replay.play().catch(() => {}); // Native controls are available if autoplay is blocked.
+    if (replay.getBoundingClientRect().top < $('header').offsetHeight)
+      replay.scrollIntoView({ block: 'start' });
+  });
+}
+replay.addEventListener('error', () => {
+  $('#replay-info').textContent = 'Playback failed. Try the MP4 download or choose another recording.';
+});
+document.addEventListener(
+  'play',
+  (e) => {
+    if (e.target !== replay && e.target instanceof HTMLVideoElement) replay.pause();
+  },
+  true,
+);

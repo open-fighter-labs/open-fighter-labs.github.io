@@ -27,6 +27,7 @@
     <script defer src="fighters.js"></script>
     <script defer src="site.js"></script>
     <link rel="stylesheet" href="create.css" />
+    <link rel="stylesheet" href="grounds.css" />
     <script defer src="example.js"></script>
     <script defer src="create.js"></script>
   </head>
@@ -72,9 +73,9 @@
         <a class="brand" href="#home"><img src="mark.svg" alt="" />Open Fighter Labs</a>
         <nav id="nav" aria-label="Main">
           <a href="#home" aria-current="location">Home</a><a href="#fighters">Fighters</a
-          ><a href="#create">Create with AI</a><a href="#lab">The Lab</a><a href="#community">Community</a>
+          ><a href="#create">Create with AI</a><a href="#proving-grounds">Proving Grounds</a><a href="#lab">The Lab</a><a href="#community">Community</a>
         </nav>
-        <a class="github" href="https://github.com/open-fighter-labs"
+        <a class="github" aria-label="Open Fighter Labs on GitHub" href="https://github.com/open-fighter-labs"
           ><svg><use href="#git" /></svg> GitHub <svg><use href="#external" /></svg
         ></a>
         <button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Navigation menu">
@@ -407,6 +408,78 @@ python3 -m story_director --file private/story.json duel --controllers human cpu
         </div>
       </dialog>
 
+      <section class="wrap section" id="proving-grounds" aria-labelledby="grounds-heading">
+        <div class="heading">
+          <h2 id="grounds-heading">Proving Grounds</h2>
+          <div class="rule"></div>
+          <a class="link" href="grounds/first-scan.html">Six-fighter report <svg><use href="#right" /></svg></a>
+        </div>
+        <div class="ring">
+          <div class="replay">
+            <video id="replay" playsinline controls preload="none" poster="grounds/arin-09.jpg"
+              src="grounds/arin-09.mp4" aria-label="Arin vs. Kung Fu Man, fight 9"></video>
+            <div class="replay-tools">
+              <span id="replay-info" role="status">Arin plays P1. Watch the combo at 0:42.</span>
+              <a href="grounds/arin-09.mp4" id="replay-download" download>Save MP4</a>
+            </div>
+          </div>
+          <div class="playlist">
+            <span class="eyebrow">IKEMEN GO &nbsp; / &nbsp; CPU 8 vs 8</span>
+            <h3>Against Kung Fu Man</h3>
+            <p>Three full rounds from Arin’s ten-fight run, plus Tavi’s throw test. All four recordings are silent.</p>
+            <div id="replays" role="group" aria-label="Play a recording">
+              <button aria-pressed="true" data-clip="arin-09" data-note="Arin plays P1. Watch the combo at 0:42.">
+                <img src="grounds/arin-09.jpg" loading="lazy" alt="" />
+                <span><small>Arin / Fight 09</small>16-hit finish</span><span class="length">0:57</span>
+              </button>
+              <button aria-pressed="false" data-clip="arin-08" data-note="Arin plays P2. He finishes with just 126 HP.">
+                <img src="grounds/arin-08.jpg" loading="lazy" alt="" />
+                <span><small>Arin / Fight 08</small>Down to 126 HP</span><span class="length">1:12</span>
+              </button>
+              <button aria-pressed="false" data-clip="arin-05" data-note="Arin plays P1. His powered attack misses. Kung Fu Man lands the knockout.">
+                <img src="grounds/arin-05.jpg" loading="lazy" alt="" />
+                <span><small>Arin / Fight 05</small>Kung Fu Man wins</span><span class="length">1:06</span>
+              </button>
+              <button aria-pressed="false" data-clip="tavi" data-note="Left, Tavi vanishes during the lift. Right, all 11 throw sprites are present.">
+                <img src="grounds/tavi.jpg" loading="lazy" alt="" />
+                <span><small>Tavi / FightCheck</small>Before and after the fix</span><span class="length">0:29</span>
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="bench">
+          <h3>Try the tested fighters</h3>
+          <p>Each fighter faced Kung Fu Man ten times at CPU level 8, five on each side. These results cover one matchup.</p>
+          <div class="bench-row">
+            <strong>Arin Vale</strong><span>6 wins · 4 losses</span><span>16-hit best</span><span>8 power-ups</span>
+            <a href="grounds/arin.json" download>Arin’s results</a><a href="grounds/od_arin.zip" download>Get Arin · 73 MiB ↓</a>
+          </div>
+          <div class="bench-row">
+            <strong>Tavi Rook</strong><span>5 wins · 5 losses</span><span>14-hit best</span><span>9 power-ups</span>
+            <a href="grounds/tavi.json" download>Tavi’s results</a><a href="grounds/od_tavi.zip" download>Get Tavi · 78 MiB ↓</a>
+          </div>
+          <p>Both downloads include all 11 throw sprites. <a href="grounds/tavi-scan.json">Tavi passed FightCheck</a>.
+            <a href="grounds/arin-scan.json">Arin has two MUGEN 1.1 warnings</a> about a distance check and an empty state.
+            These recordings show IKEMEN GO on Linux.</p>
+          <details>
+            <summary>How to install and test a fighter</summary>
+            <p>Use a separate copy of desktop IKEMEN GO. Extract the ZIP and copy <code>od_arin</code> or
+              <code>od_tavi</code> into <code>chars/</code>. Add the folder name on a line under
+              <code>[Characters]</code> in <code>data/select.def</code>. Restart the game and pick Kung Fu Man as P1.</p>
+            <p>In training, stand close, hold forward and press Y to throw. Watch your fighter through the lift,
+              release and landing. <a href="https://github.com/open-fighter-labs/fightcheck/blob/main/docs/tutorials/tavi.md">Follow the FightCheck tutorial</a>.</p>
+          </details>
+          <details>
+            <summary>Why did Tavi win a fight but disappear during a throw?</summary>
+            <p>In the <a href="grounds/first-scan.html">initial six-fighter test</a>, each fighter completed one round.
+              Tavi won with 305 HP, yet her build lacked all 11 sprites Kung Fu Man needed for his throw.
+              Lumi, Mara, Oren and Vesper also had missing sprites.</p>
+            <p>The <a href="grounds/tavi-retest.json">repaired Tavi scan</a> shows all 11 sprites present.
+              The ten-fight results above use separate builds and runs. Both benchmark reports retain a warning about
+              Kung Fu Man’s state 1027.</p>
+          </details>
+        </div>
+      </section>
       <section class="wrap section" id="lab">
         <div class="heading">
           <h2>Inside the Lab</h2>

@@ -4,6 +4,10 @@ The browser game adapts Story Director's browser-fighter plugin. Character Engin
 provided the fighter export, Move Lab example, and navigation icon geometry for
 GitHub. The throw comparison is from the FightCheck tutorial.
 
+Proving Grounds shows recorded desktop IKEMEN GO matches against Kung Fu Man.
+The test ZIPs contain only Open Door fighter files and installation notes.
+Kung Fu Man and the game engine are not included. This is an independent project.
+
 https://github.com/open-fighter-labs/story-director
 https://github.com/open-fighter-labs/character-engine
 https://github.com/open-fighter-labs/fightcheck

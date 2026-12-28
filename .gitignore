@@ -7,3 +7,6 @@ node_modules/
 /public/play/assets/roster.js
 /public/play/story/*.mp4
 /public/media/*.mp4
+
+/public/grounds/*.mp4
+/public/grounds/*.zip

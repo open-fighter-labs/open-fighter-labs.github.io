@@ -1,0 +1,451 @@
+{
+  "format": "kfm-benchmark/1",
+  "profile": {
+    "format": "fighter-profile/1",
+    "id": "tavi",
+    "folder": "od_tavi",
+    "engineName": "od_tavi",
+    "name": "Tavi Rook",
+    "style": "Counter grappling",
+    "combo": "high",
+    "powerUp": "high",
+    "comboTarget": 12,
+    "special": "Carry Through",
+    "specialStates": [
+      1000
+    ],
+    "powerName": "Return Line",
+    "powerStates": [
+      3000
+    ],
+    "poweredStates": [
+      3100
+    ]
+  },
+  "settings": {
+    "opponent": "Kung Fu Man",
+    "aiLevel": 8,
+    "rounds": 10,
+    "seconds": 99,
+    "stage": "stages/stage0.def"
+  },
+  "sprites": {
+    "required": 63,
+    "throw": 11,
+    "missing": []
+  },
+  "fighterFiles": {
+    "od_tavi.air": "fc6d69a8856284a1da5ca11fb9695e300e51e5f1f9c75a1f1b1a7282a997f6eb",
+    "od_tavi.cmd": "999b5ed86e7260d5b14370814b3722acddfac2a480b808420833f5a5750e0a17",
+    "od_tavi.cns": "c909fcfe65e7c2fead77c6df397220558f3728f4d859e2531fba3bf41199b450",
+    "od_tavi.def": "451aa0824de339e649f754a946addfcf1768a42de1f029572267a053a6d1621f",
+    "od_tavi.sff": "258410e424924785d06a4877e47c77c55cd6c478e9ddf0740907562d15b12bb6",
+    "od_tavi.snd": "577af7596bdf0e5cdc26cc6c8575af7336d05a76313bebbe73d2aca5c56ba6ea"
+  },
+  "opponentFiles": {
+    "ending.def": "a20eef6761aa419c989d06a19af790c48d96e56d28f115674353fd11c6b4f479",
+    "ending.sff": "abd3b10e42d3518a86c214ee38a394c8e2f08984e165387c47fa7a1153a37484",
+    "intro.def": "44172e5aa8612ffd485b8d04236339fd70b2eab480075d5937eac448bc91713e",
+    "intro.sff": "ea90366a6f85fd60e4940de3c37636c7b4c80a96c61e72edd02fd07e0d18229d",
+    "kfm.air": "749c13eca8c6c550884df992615a12b9a694f42874410d470a3bcd8a4ee54a39",
+    "kfm.cmd": "2c4a52e3f425d6a1a4303a44405ac060f3c122f1a4a1a5447d3dc95ee3adb88b",
+    "kfm.cns": "13aa62f6b6febab4fd02b58b5316ac080bca236c629519f25756dc8b6740a1a5",
+    "kfm.def": "8f38b34cd5a564fdf29e9212fca074c71aff6dfe80d50ed68cc6e6dfb0b56ed5",
+    "kfm.sff": "d838a37e81ad32969799d18e00fda239441727b29b80c05970550ab546ddcca0",
+    "kfm.snd": "daae16a39cc22b5eaf7b40c09a20076ee2278c1fb34ab40af4caa3f3b4db669a",
+    "movelist.dat": "2f7d3dc2fd50bde1826158333a2a357cf880dff5986cad3280ad1b83e986aefc",
+    "readme.txt": "f084aa6ec127804568fb0f409fbfd1bc5ab71aaa448283dbaf732f42e86301ac"
+  },
+  "runtime": {
+    "Ikemen_GO_Linux": "997da5ce561ac24c6eef2e9c87cfc2502c508fe5b5631d1dda0173e66c043c0f",
+    "stages/stage0.def": "219d46e2670943ab9e696c5215b782364a330111387852967f863212e8b88cb0",
+    "stages/stage0.sff": "1073f2b4d22f34436fec9e90847b81109a270780a906054211f9a9acc144514c",
+    "external/script/debug.lua": "44653ffccb8513042443643f19de0aade81a31678ce2284473c23165a97901e5",
+    "save/config.ini": "b80f742ed523641153388bc1c0809985519be44547a7aeba7b4cccb8a4d908d0"
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "side": 1,
+      "players": [
+        "od_tavi",
+        "Kung Fu Man"
+      ],
+      "ai": [
+        8,
+        8
+      ],
+      "life": [
+        2,
+        0
+      ],
+      "lifeMax": [
+        1000,
+        1000
+      ],
+      "outcome": "win",
+      "finish": "KO",
+      "ticks": 3068,
+      "seconds": 51.13,
+      "maxCombo": 10,
+      "peakPower": 3000,
+      "blocks": 4,
+      "recoveries": 9,
+      "specials": 2,
+      "powerUps": 1,
+      "poweredMoves": 0,
+      "specialConnections": 2,
+      "poweredConnections": 0,
+      "logSha256": "55722186c9ca6d38d93a10aced2fd414a3517db86b35942c4cfbc77ddcdf6952",
+      "traceSha256": "5421a74ac00f28e2cb637cec3f1fe207dbf3d055bc5632ef03f836bb762299c8"
+    },
+    {
+      "round": 2,
+      "side": 2,
+      "players": [
+        "Kung Fu Man",
+        "od_tavi"
+      ],
+      "ai": [
+        8,
+        8
+      ],
+      "life": [
+        0,
+        274
+      ],
+      "lifeMax": [
+        1000,
+        1000
+      ],
+      "outcome": "win",
+      "finish": "KO",
+      "ticks": 2311,
+      "seconds": 38.52,
+      "maxCombo": 10,
+      "peakPower": 3000,
+      "blocks": 2,
+      "recoveries": 5,
+      "specials": 2,
+      "powerUps": 1,
+      "poweredMoves": 0,
+      "specialConnections": 2,
+      "poweredConnections": 0,
+      "logSha256": "ccf9341b2bf79352bc79386b3d1fc98507dab103d4da45742b1eaa06535cff18",
+      "traceSha256": "13a91c8554c467a17e4442db98585d11a31f476811346677e6d8e1958111b5b0"
+    },
+    {
+      "round": 3,
+      "side": 1,
+      "players": [
+        "od_tavi",
+        "Kung Fu Man"
+      ],
+      "ai": [
+        8,
+        8
+      ],
+      "life": [
+        0,
+        221
+      ],
+      "lifeMax": [
+        1000,
+        1000
+      ],
+      "outcome": "loss",
+      "finish": "KO",
+      "ticks": 2444,
+      "seconds": 40.73,
+      "maxCombo": 10,
+      "peakPower": 3000,
+      "blocks": 2,
+      "recoveries": 5,
+      "specials": 2,
+      "powerUps": 1,
+      "poweredMoves": 0,
+      "specialConnections": 2,
+      "poweredConnections": 0,
+      "logSha256": "7d836787842d8a75db6fbf2ffd5960bd7fc53e70b842464d142d26f1fef58431",
+      "traceSha256": "7a1cc54dc49938d4813863a8ae57cbd873f56da9fa39275e3723cac8f9a4450d"
+    },
+    {
+      "round": 4,
+      "side": 2,
+      "players": [
+        "Kung Fu Man",
+        "od_tavi"
+      ],
+      "ai": [
+        8,
+        8
+      ],
+      "life": [
+        321,
+        0
+      ],
+      "lifeMax": [
+        1000,
+        1000
+      ],
+      "outcome": "loss",
+      "finish": "KO",
+      "ticks": 2611,
+      "seconds": 43.52,
+      "maxCombo": 10,
+      "peakPower": 3000,
+      "blocks": 10,
+      "recoveries": 7,
+      "specials": 1,
+      "powerUps": 1,
+      "poweredMoves": 0,
+      "specialConnections": 1,
+      "poweredConnections": 0,
+      "logSha256": "44ae1924531e8ae4d1fe5b171984d0fb02f0a0f31e42b40ac02de9f6e4354ed9",
+      "traceSha256": "e500bbbddf96d82fe5c8b0b08faa71bf7594cee4564317d7ab57cc4419f26e6c"
+    },
+    {
+      "round": 5,
+      "side": 1,
+      "players": [
+        "od_tavi",
+        "Kung Fu Man"
+      ],
+      "ai": [
+        8,
+        8
+      ],
+      "life": [
+        0,
+        539
+      ],
+      "lifeMax": [
+        1000,
+        1000
+      ],
+      "outcome": "loss",
+      "finish": "KO",
+      "ticks": 2855,
+      "seconds": 47.58,
+      "maxCombo": 10,
+      "peakPower": 2631,
+      "blocks": 0,
+      "recoveries": 8,
+      "specials": 1,
+      "powerUps": 0,
+      "poweredMoves": 0,
+      "specialConnections": 1,
+      "poweredConnections": 0,
+      "logSha256": "e6eb914e30ccf098d02bab125965559777a6f47ef7bd2c81d063253004bebca5",
+      "traceSha256": "a0b62cb87d3c78d2f5e9f4ab0e8c4ab2e1f42146ea015acf69d4b8aa913f9d0e"
+    },
+    {
+      "round": 6,
+      "side": 2,
+      "players": [
+        "Kung Fu Man",
+        "od_tavi"
+      ],
+      "ai": [
+        8,
+        8
+      ],
+      "life": [
+        0,
+        54
+      ],
+      "lifeMax": [
+        1000,
+        1000
+      ],
+      "outcome": "win",
+      "finish": "KO",
+      "ticks": 3264,
+      "seconds": 54.4,
+      "maxCombo": 14,
+      "peakPower": 3000,
+      "blocks": 6,
+      "recoveries": 7,
+      "specials": 0,
+      "powerUps": 1,
+      "poweredMoves": 1,
+      "specialConnections": 0,
+      "poweredConnections": 1,
+      "logSha256": "a64c9c52c77b2f185ec7cce55823752bd7b56700b40963fb016591ab9e9b5427",
+      "traceSha256": "84444a5b68512dfa87301d821a55528a4c9e3f3bc186cfd5a585f44bd5088222"
+    },
+    {
+      "round": 7,
+      "side": 1,
+      "players": [
+        "od_tavi",
+        "Kung Fu Man"
+      ],
+      "ai": [
+        8,
+        8
+      ],
+      "life": [
+        0,
+        591
+      ],
+      "lifeMax": [
+        1000,
+        1000
+      ],
+      "outcome": "loss",
+      "finish": "KO",
+      "ticks": 2239,
+      "seconds": 37.32,
+      "maxCombo": 1,
+      "peakPower": 3000,
+      "blocks": 0,
+      "recoveries": 9,
+      "specials": 0,
+      "powerUps": 1,
+      "poweredMoves": 0,
+      "specialConnections": 0,
+      "poweredConnections": 0,
+      "logSha256": "7fe87cdedefe17d464bb701d7804fa0b33cf77ebc4cd50afdfc093d863d33323",
+      "traceSha256": "f4f1bd0bf92a99fce3c3716e12338fcdcc906511ade6dd8f2ec04ba60d31a725"
+    },
+    {
+      "round": 8,
+      "side": 2,
+      "players": [
+        "Kung Fu Man",
+        "od_tavi"
+      ],
+      "ai": [
+        8,
+        8
+      ],
+      "life": [
+        6,
+        0
+      ],
+      "lifeMax": [
+        1000,
+        1000
+      ],
+      "outcome": "loss",
+      "finish": "KO",
+      "ticks": 2473,
+      "seconds": 41.22,
+      "maxCombo": 10,
+      "peakPower": 3000,
+      "blocks": 4,
+      "recoveries": 7,
+      "specials": 2,
+      "powerUps": 1,
+      "poweredMoves": 0,
+      "specialConnections": 2,
+      "poweredConnections": 0,
+      "logSha256": "c0de283eaf14e749f02eb976ccccd4ca6f09d7fd20eb74309f9f33d45852228b",
+      "traceSha256": "971701e6607fac1e5b4f04e5ea9ebae3d5b4c19dd49d7131cc7bb327a5cf2241"
+    },
+    {
+      "round": 9,
+      "side": 1,
+      "players": [
+        "od_tavi",
+        "Kung Fu Man"
+      ],
+      "ai": [
+        8,
+        8
+      ],
+      "life": [
+        65,
+        0
+      ],
+      "lifeMax": [
+        1000,
+        1000
+      ],
+      "outcome": "win",
+      "finish": "KO",
+      "ticks": 3116,
+      "seconds": 51.93,
+      "maxCombo": 2,
+      "peakPower": 3000,
+      "blocks": 8,
+      "recoveries": 7,
+      "specials": 1,
+      "powerUps": 1,
+      "poweredMoves": 0,
+      "specialConnections": 1,
+      "poweredConnections": 0,
+      "logSha256": "9d09aa1b7ae5d444644de74ef2b285375c4bd5a9c99b85123644e85686a1274c",
+      "traceSha256": "989ca91b836d107f33cdfeea9f01ebc14a80a7e3d6b723c6f22d71b20d9de619"
+    },
+    {
+      "round": 10,
+      "side": 2,
+      "players": [
+        "Kung Fu Man",
+        "od_tavi"
+      ],
+      "ai": [
+        8,
+        8
+      ],
+      "life": [
+        0,
+        85
+      ],
+      "lifeMax": [
+        1000,
+        1000
+      ],
+      "outcome": "win",
+      "finish": "KO",
+      "ticks": 2682,
+      "seconds": 44.7,
+      "maxCombo": 14,
+      "peakPower": 3000,
+      "blocks": 2,
+      "recoveries": 10,
+      "specials": 1,
+      "powerUps": 1,
+      "poweredMoves": 1,
+      "specialConnections": 1,
+      "poweredConnections": 1,
+      "logSha256": "b4fda7b5dc027e12a6e204bbcdfcbf822858379db7f9d8eefb01a9fe4062b3c1",
+      "traceSha256": "eb53219222cb08412c20a0a072e5d8449ae77004a67744499d5b6c00f12412b7"
+    }
+  ],
+  "summary": {
+    "blocks": 38,
+    "recoveries": 74,
+    "specials": 12,
+    "powerUps": 9,
+    "poweredMoves": 2,
+    "specialConnections": 12,
+    "poweredConnections": 2,
+    "wins": 5,
+    "losses": 5,
+    "draws": 0,
+    "winsBySide": [
+      2,
+      3
+    ],
+    "maxCombo": 14,
+    "comboTargetRounds": 2,
+    "meanSeconds": 45.11
+  },
+  "observed": {
+    "sprites": true,
+    "combo": true,
+    "guard": true,
+    "recovery": true,
+    "special": true,
+    "powerUp": true,
+    "poweredMove": true
+  },
+  "warnings": [
+    "WARNING: Kung Fu Man's state 1027 in kfm.cns, line 1476: Unknown state controller parameter(s): x, y",
+    "WARNING: Kung Fu Man's state 1027 in kfm.cns, line 1476: Unknown state controller parameter(s): y, x"
+  ],
+  "review": "manual-review-required"
+}

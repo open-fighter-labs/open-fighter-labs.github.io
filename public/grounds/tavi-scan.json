@@ -1,0 +1,40 @@
+{
+  "format": "fightcheck-scan/1",
+  "version": "0.1.0",
+  "summary": {
+    "pass": 1
+  },
+  "fighters": [
+    {
+      "folder": "od_tavi",
+      "errors": [],
+      "warnings": [],
+      "runtime": {
+        "status": "untested"
+      },
+      "files": {
+        "od_tavi.air": "fc6d69a8856284a1da5ca11fb9695e300e51e5f1f9c75a1f1b1a7282a997f6eb",
+        "od_tavi.cmd": "999b5ed86e7260d5b14370814b3722acddfac2a480b808420833f5a5750e0a17",
+        "od_tavi.cns": "c909fcfe65e7c2fead77c6df397220558f3728f4d859e2531fba3bf41199b450",
+        "od_tavi.def": "451aa0824de339e649f754a946addfcf1768a42de1f029572267a053a6d1621f",
+        "od_tavi.sff": "258410e424924785d06a4877e47c77c55cd6c478e9ddf0740907562d15b12bb6",
+        "od_tavi.snd": "577af7596bdf0e5cdc26cc6c8575af7336d05a76313bebbe73d2aca5c56ba6ea"
+      },
+      "buildSha256": "8f0e88036e5ea37ce5a2b7cdf6195c783ab9d77b8747a0c768aa192ef2a8b912",
+      "definition": "od_tavi.def",
+      "name": "od_tavi",
+      "displayname": "Tavi Rook",
+      "engineProvided": "common1.cns",
+      "sprites": {
+        "total": 594,
+        "required": 63,
+        "throw": 11,
+        "missing": []
+      },
+      "actions": 96,
+      "referencedSprites": 474,
+      "missingReferences": [],
+      "status": "pass"
+    }
+  ]
+}
