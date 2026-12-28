@@ -4,10 +4,10 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#090a0e" />
-    <title>Open Fighter Labs — The Open Door</title>
+    <title>Open Fighter Labs — Play and create fighting games</title>
     <meta
       name="description"
-      content="Step into The Open Door, an arcade fighter with six original characters and four endings. Play in your browser and explore the open-source tools behind the fights."
+      content="Play The Open Door, then make your own fighting game with AI prompts, Character Engine and Story Director. Share your work and help improve the tools."
     />
     <link rel="icon" href="mark.svg" />
     <link rel="preload" as="font" href="fonts/anton.woff2" type="font/woff2" crossorigin />
@@ -15,6 +15,9 @@
     <link rel="stylesheet" href="style.css" />
     <script defer src="fighters.js"></script>
     <script defer src="site.js"></script>
+    <link rel="stylesheet" href="create.css" />
+    <script defer src="example.js"></script>
+    <script defer src="create.js"></script>
   </head>
   <body id="home">
     <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="defs">
@@ -58,7 +61,7 @@
         <a class="brand" href="#home"><img src="mark.svg" alt="" />Open Fighter Labs</a>
         <nav id="nav" aria-label="Main">
           <a href="#home" aria-current="location">Home</a><a href="#fighters">Fighters</a
-          ><a href="#lab">The Lab</a><a href="#community">Community</a>
+          ><a href="#create">Create with AI</a><a href="#lab">The Lab</a><a href="#community">Community</a>
         </nav>
         <a class="github" href="https://github.com/open-fighter-labs"
           ><svg><use href="#git" /></svg> GitHub <svg><use href="#external" /></svg
@@ -79,7 +82,7 @@
           <div id="sparks"></div>
         </div>
         <div class="wrap">
-          <div class="eyebrow"><i></i>Featured game</div>
+          <div class="eyebrow"><i></i>Example game</div>
           <h1 id="title"><span>The Open</span> <span>Door</span></h1>
           <p>Arin got the medal. Tavi saved his life.<br />Now they face each other in the ring.</p>
           <div class="actions">
@@ -100,6 +103,9 @@
               <svg><use href="#branch" /></svg>4 endings
             </li>
           </ul>
+          <a class="link make" href="#create"
+            >Make your own game with AI <svg><use href="#right" /></svg
+          ></a>
         </div>
       </section>
       <section class="wrap section" id="fighters">
@@ -113,6 +119,283 @@
         <div id="roster"></div>
         <noscript>Enable JavaScript to preview fighters and play.</noscript>
       </section>
+      <section class="wrap section" id="create" aria-labelledby="creator-heading">
+        <div class="heading">
+          <h2 id="creator-heading">Create with AI</h2>
+          <div class="rule"></div>
+        </div>
+        <p class="intro">
+          The Open Door is our example game. Start yours with a fighter or a story. Use the prompts in your
+          favorite AI tools, then bring the results back here.
+        </p>
+        <div class="builder">
+          <div role="group" class="switch" aria-label="Choose a project">
+            <button aria-pressed="true" aria-controls="character">Make a fighter</button>
+            <button aria-pressed="false" aria-controls="story">Design a game</button>
+          </div>
+          <div id="character" class="workspace">
+            <div class="editor">
+              <div class="eyebrow">Character Engine</div>
+              <h3>Who’s stepping into the ring?</h3>
+              <label for="concept">Describe their look and fighting style</label>
+              <textarea id="concept" rows="3" maxlength="1200">
+A rooftop courier with silver twists, a cobalt coat and taped fists. A boxer who never backs up.</textarea
+              >
+              <p>
+                Swap in your own idea. Paste the guard prompt into an image tool such as ChatGPT Images. Save
+                the result as a transparent PNG.
+              </p>
+              <div class="tools">
+                <button class="btn" data-copy="art">Copy guard prompt</button
+                ><button class="link" data-view="art">Read prompt</button>
+              </div>
+            </div>
+            <div class="demo">
+              <div class="stage">
+                <img id="guard" src="media/arin.webp" alt="Arin in a ready stance" loading="lazy" />
+                <img src="media/tavi.webp" alt="Tavi facing the first fighter" loading="lazy" />
+                <span class="sticker">Guard preview</span>
+              </div>
+              <div class="tools">
+                <button class="link" id="pick-art">
+                  Preview your PNG <svg><use href="#right" /></svg></button
+                ><input type="file" accept="image/png" id="upload" hidden /><button
+                  class="link"
+                  id="reset-art"
+                  hidden
+                >
+                  Reset
+                </button>
+              </div>
+              <p id="art-state" role="status">
+                Arin and Tavi from The Open Door. Check your own stance here. Your file stays on this device.
+              </p>
+            </div>
+            <details class="guide">
+              <summary>From a drawing to a playable fighter</summary>
+              <ol>
+                <li>
+                  <strong>Check the guard.</strong> Can you see both feet, hands and elbows? Ask the image
+                  tool to fix any overlaps before starting the rig.
+                </li>
+                <li>
+                  <strong>Separate the parts.</strong> Use the
+                  <a
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    href="https://open-fighter-labs.github.io/character-engine/artwork/renzo-starter.zip"
+                    >Renzo starter ZIP</a
+                  >
+                  as a guide. Paint the hidden edges behind joints. Save each moving part as a transparent
+                  layer and record its position in <code>character.json</code>.
+                </li>
+                <li>
+                  <strong>Test one punch.</strong> Give your coding assistant the layers and
+                  <a
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    href="https://github.com/open-fighter-labs/character-engine/blob/main/SKILL.md"
+                    >Character Engine instructions</a
+                  >. Review the guard, fist at contact and return to stance.
+                </li>
+                <li>
+                  <strong>Build the move set.</strong> Add movement, defense, attacks, hit reactions and
+                  recovery. Follow the
+                  <a
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    href="https://github.com/open-fighter-labs/character-engine/tree/main/src/exporters/mugen"
+                    >fighter export guide</a
+                  >, run
+                  <a
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    href="https://github.com/open-fighter-labs/fightcheck"
+                    >FightCheck</a
+                  >
+                  and test a match in IKEMEN GO.
+                </li>
+              </ol>
+              <div class="tools">
+                <button class="link" data-copy="rig">Copy coding assistant prompt</button
+                ><button class="link" data-view="rig">Read prompt</button>
+              </div>
+            </details>
+          </div>
+          <div id="story" class="workspace" hidden>
+            <div class="editor">
+              <div class="eyebrow">Story Director</div>
+              <h3>What’s worth fighting for?</h3>
+              <label for="idea">Give your rivals a reason to fight</label>
+              <textarea id="idea" rows="3" maxlength="1200">
+Two couriers race for the last train out of a flooded city. Both carry the same ticket. Who tears it up?</textarea
+              >
+              <label class="count-label"
+                >Fighters
+                <select id="cast-size">
+                  <option>2</option>
+                  <option>3</option>
+                  <option>4</option>
+                  <option>5</option>
+                  <option selected>6</option>
+                </select>
+                <span>2 player slots</span></label
+              >
+              <p>
+                Paste the story prompt into a writing assistant such as ChatGPT. It asks for a cast, three
+                scenes and four endings in JSON.
+              </p>
+              <div class="tools">
+                <button class="btn" data-copy="story">Copy story prompt</button
+                ><button class="link" data-view="story">Read prompt</button>
+              </div>
+            </div>
+            <div class="demo">
+              <div class="ending">
+                <img
+                  src="media/decision.jpg"
+                  alt="Arin holds the medal in front of the cameras."
+                  loading="lazy"
+                />
+                <span class="sticker">The Open Door · Spoilers</span>
+                <button id="watch-route" aria-label="Watch selected ending">
+                  <svg><use href="#play" /></svg>
+                </button>
+              </div>
+              <div class="route">
+                <label
+                  >Winner<select id="winner">
+                    <option value="0">Arin</option>
+                    <option value="1">Tavi</option>
+                  </select></label
+                >
+                <label
+                  >Medal choice<select id="choice">
+                    <option value="0">Reveal the name</option>
+                    <option value="1">Keep it hidden</option>
+                  </select></label
+                >
+              </div>
+              <p>
+                Try a different winner or decision. Press play to watch the ending that Story Director selects
+                for that combination.
+              </p>
+            </div>
+            <details class="guide" id="import">
+              <summary>Bring back your AI response or try a sample</summary>
+              <label for="reply"
+                >Paste the JSON from your writing assistant. Download your draft before leaving this
+                page.</label
+              >
+              <textarea
+                id="reply"
+                rows="5"
+                spellcheck="false"
+                maxlength="100000"
+                placeholder='{"title": "...", "roster": [...], ...}'
+              ></textarea>
+              <div class="tools">
+                <button class="btn" id="read-story">Review draft</button
+                ><button class="link" id="sample">Try a sample reply</button>
+              </div>
+              <p id="message" role="status"></p>
+              <div id="draft" hidden>
+                <h3 id="draft-title"></h3>
+                <p id="hook"></p>
+                <ol id="scenes"></ol>
+                <p>Choose a fighter to start their guard prompt.</p>
+                <div id="draft-roster"></div>
+                <h4 id="decision"></h4>
+                <div id="results"></div>
+                <button class="btn" id="save">Download story.json</button>
+              </div>
+            </details>
+            <details class="guide">
+              <summary>From a story draft to a browser game</summary>
+              <ol>
+                <li>
+                  <strong>Play the first duel as text.</strong> Download your draft above. Put
+                  <code>story.json</code> in the <code>private/</code> folder of a local
+                  <a
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    href="https://github.com/open-fighter-labs/story-director"
+                    >Story Director</a
+                  >
+                  checkout. Run these commands there with Python 3.10 or newer.
+                </li>
+              </ol>
+              <pre tabindex="0">
+python3 -m story_director --file private/story.json review --html private/review.html
+python3 -m story_director --file private/story.json duel --controllers human cpu</pre
+              >
+              <ol start="2">
+                <li>
+                  <strong>Review the branches.</strong> Open <code>private/review.html</code>. Compare both
+                  decisions under each winner. Keep the draft until the roster and endings work together.
+                </li>
+                <li>
+                  <strong>Make the fighters.</strong> Use the fighter guide for each character. Match the
+                  draft IDs to your
+                  <a
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    href="https://github.com/open-fighter-labs/character-engine/tree/main/examples/the-open-door"
+                    >Character Engine browser pack</a
+                  >. Gather a stage, sounds and permission to share every asset.
+                </li>
+                <li>
+                  <strong>Package the game.</strong> After approval, try local versus with the
+                  <a
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    href="https://github.com/open-fighter-labs/story-director/tree/main/plugins/browser-fighter"
+                    >browser plugin</a
+                  >. Add an opening and four ending clips for Story mode. See how
+                  <a
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    href="https://github.com/open-fighter-labs/story-director/tree/main/examples/the-open-door"
+                    >The Open Door</a
+                  >
+                  fits together.
+                </li>
+              </ol>
+              <div class="tools">
+                <button class="link" data-copy="game">Copy coding assistant prompt</button
+                ><button class="link" data-view="game">Read prompt</button>
+              </div>
+            </details>
+          </div>
+          <div class="copy-status" role="status"></div>
+        </div>
+      </section>
+      <dialog id="prompt-view" aria-labelledby="prompt-title">
+        <div class="top">
+          <h3 id="prompt-title">Your prompt</h3>
+          <button class="close" aria-label="Close prompt">
+            <svg><use href="#close" /></svg>
+          </button>
+        </div>
+        <textarea readonly aria-label="Prompt text" rows="14"></textarea>
+        <div class="bottom">
+          <span role="status"></span><button class="btn" id="copy-visible">Copy prompt</button>
+        </div>
+      </dialog>
+      <dialog id="outcome" aria-labelledby="ending-title">
+        <div class="top">
+          <h3 id="ending-title"></h3>
+          <button class="close" aria-label="Close ending">
+            <svg><use href="#close" /></svg>
+          </button>
+        </div>
+        <video controls playsinline preload="none"></video>
+        <div class="bottom">
+          <button class="link" id="change-ending">Change the outcome</button
+          ><a class="btn" href="play/index.html?mode=story">Play story</a>
+        </div>
+      </dialog>
+
       <section class="wrap section" id="lab">
         <div class="heading">
           <h2>Inside the Lab</h2>
@@ -170,8 +453,8 @@
               Who won the fight? What did Arin do with the medal? Story Director turns those two answers into
               four endings.
             </p>
-            <a href="play/index.html?mode=story" class="link"
-              >Play story mode <svg><use href="#right" /></svg
+            <a href="#create" class="link" data-design
+              >Explore Story Director <svg><use href="#right" /></svg
             ></a>
           </article>
         </div>
@@ -180,11 +463,37 @@
         <div class="wrap">
           <div>
             <h2>Join Open Fighter Labs</h2>
-            <p>Bring a fighter, share a fix, or help build the next story.</p>
+            <p>
+              Show us a guard pose or a playable match. Tell us what you tried, where you got stuck and what
+              would help the next creator.
+            </p>
+            <p>
+              Want to contribute?
+              <a href="https://github.com/orgs/open-fighter-labs/repositories">Pick a repository</a> and open
+              a pull request with a fix, example or tutorial.
+            </p>
+            <small
+              >Project and feedback links open public GitHub forms. Share only work you have permission to
+              post.</small
+            >
           </div>
-          <a class="btn" href="https://github.com/open-fighter-labs"
-            ><svg><use href="#git" /></svg>Visit GitHub</a
-          >
+          <div class="community-links">
+            <a
+              class="btn"
+              target="_blank"
+              rel="noopener noreferrer"
+              id="share"
+              href="https://github.com/open-fighter-labs/open-fighter-labs.github.io/issues/new?title=Showcase%20%7C%20My%20project&amp;body=What%20I%20made%0A%0AHow%20I%20used%20AI%0A%0AProject%20link%20or%20screenshot%0A%0AFeedback%20I%20would%20like%0A"
+              >Share a project <svg><use href="#external" /></svg></a
+            ><a
+              class="btn ghost"
+              target="_blank"
+              rel="noopener noreferrer"
+              id="feedback"
+              href="https://github.com/open-fighter-labs/open-fighter-labs.github.io/issues/new?title=Feedback%20%7C%20&amp;body=I%20tried%0A%0AI%20expected%0A%0AWhat%20happened%0A%0AMy%20suggestion%0A"
+              >Give feedback <svg><use href="#external" /></svg
+            ></a>
+          </div>
         </div>
       </section>
     </main>

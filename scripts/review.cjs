@@ -74,7 +74,7 @@ async function run() {
     await p.keyboard.up('ArrowLeft');
     await wait('duel.players[0].x>450&&duel.players[1].x<835');
     await click('.logo');
-    await click('#lab article:last-child .link');
+    await click('#lab article:last-child .visual');
     await wait('mode===3&&phase==="pick"');
     await click('#start');
     await wait('phase==="film"&&video.readyState>=2');

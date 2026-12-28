@@ -50,7 +50,7 @@ const showVideo = (dialog, src) => {
   if (!dialog.open) dialog.showModal();
   video.play().catch(() => {}); // Native controls remain available when autoplay is restricted.
 };
-for (const dialog of document.querySelectorAll('dialog')) {
+for (const dialog of document.querySelectorAll('dialog:has(video)')) {
   dialog.querySelector('.close').onclick = () => dialog.close();
   dialog.onclick = (event) => {
     const bounds = dialog.getBoundingClientRect();

@@ -2,6 +2,16 @@
 
 The Open Door is the first playable example on the Open Fighter Labs homepage. It includes six fighter previews, a captioned opening, one-player and local two-player matches, CPU spectating and a four-ending story. The in-browser match uses Story Director’s web engine and Character Engine exports. Desktop IKEMEN GO is a separate runtime.
 
+## Create with AI
+
+Open **Create with AI** on the homepage. The prompt builders work locally. Visitors choose their own writing or image tools and decide what to share. The site sends no prompts, artwork or drafts to a model or database.
+
+- **Make a fighter** builds a guard pose prompt and previews a local PNG next to Tavi. This checks the design visually. Rigging, animation, export and playtesting happen in the linked tools.
+- **Design a game** takes a premise and two to six fighters. Paste the writing assistant’s JSON response or try The Open Door sample. Review the four outcomes, choose a character to prepare their art prompt and download a Story Director draft. The sample leaves existing inputs alone. Save before leaving the page.
+- **Community** opens prefilled GitHub issue forms for public showcases and feedback. A visitor decides whether to submit.
+
+The draft conversion follows Story Director’s two-player browser format and assigns the roster kits in the same order as its draft compiler. Run its review and text duel commands against a downloaded sample after changing the draft structure.
+
 ## Review locally
 
 The complete review ZIP includes all assets. Extract the archive, enter its root directory and run these commands with Node 24 and Python 3.
@@ -26,6 +36,7 @@ With Chromium and playwright-core 1.66.1 available to Node, run the following ag
 ```sh
 node scripts/review.cjs http://127.0.0.1:8765/
 node scripts/endings.cjs http://127.0.0.1:8765/
+node scripts/create.cjs http://127.0.0.1:8765/
 ```
 
 ## Hosting after review
