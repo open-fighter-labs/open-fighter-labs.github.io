@@ -1,0 +1,9 @@
+node_modules/
+*.log
+.DS_Store
+.env*
+# Media distributed with the review build, outside source history
+/public/play/assets/fighter-*.js
+/public/play/assets/roster.js
+/public/play/story/*.mp4
+/public/media/*.mp4

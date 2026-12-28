@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#090a0e" />
+    <title>Open Fighter Labs — The Open Door</title>
+    <meta
+      name="description"
+      content="Step into The Open Door, an arcade fighter with six original characters and four endings. Play in your browser and explore the open-source tools behind the fights."
+    />
+    <link rel="icon" href="mark.svg" />
+    <link rel="preload" as="font" href="fonts/anton.woff2" type="font/woff2" crossorigin />
+    <link rel="preload" as="image" href="media/cover.webp" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="fighters.js"></script>
+    <script defer src="site.js"></script>
+  </head>
+  <body id="home">
+    <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" class="defs">
+      <defs>
+        <symbol id="git" viewBox="0 0 24 24">
+          <path
+            fill="currentColor"
+            stroke="none"
+            d="M12 .5a11.8 11.8 0 0 0-3.73 23c.59.1.8-.25.8-.57v-2.2c-3.3.72-4-1.4-4-1.4-.53-1.37-1.31-1.73-1.31-1.73-1.08-.74.08-.72.08-.72 1.19.08 1.82 1.22 1.82 1.22 1.06 1.82 2.78 1.3 3.45 1 .1-.76.41-1.28.75-1.57-2.63-.3-5.4-1.31-5.4-5.86 0-1.3.47-2.36 1.23-3.19-.12-.3-.53-1.5.12-3.15 0 0 1-.32 3.26 1.22a11.3 11.3 0 0 1 5.94 0c2.26-1.54 3.26-1.22 3.26-1.22.65 1.65.24 2.85.12 3.15.76.83 1.23 1.9 1.23 3.19 0 4.56-2.78 5.55-5.42 5.85.43.37.81 1.1.81 2.21v3.2c0 .32.21.68.81.57A11.8 11.8 0 0 0 12 .5Z"
+          />
+        </symbol>
+        <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13" /></symbol>
+        <symbol id="right" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7" /></symbol>
+        <symbol id="gamepad" viewBox="0 0 24 24">
+          <path d="M7 5h10q3 0 4 5l1 6c.7 4.8-3.4 4.4-5.9.6H7.9C5.4 20.4 1.3 20.8 2 16l1-6q1-5 4-5Z" />
+          <path d="M6 11h4m-2-2v4m7-1h.1M18 10h.1" />
+        </symbol>
+        <symbol id="play" viewBox="0 0 24 24">
+          <path d="M6 4v16l14-8z" fill="currentColor" stroke-width="1" />
+        </symbol>
+        <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5" /></symbol>
+        <symbol id="group" viewBox="0 0 24 24">
+          <circle cx="9" cy="8" r="3.6" />
+          <path d="M2 20v-1c0-6 14-6 14 0v1M16 5c4 0 4 6 0 6m3 4q3 1 3 5" />
+        </symbol>
+        <symbol id="branch" viewBox="0 0 24 24">
+          <path d="M6 7v10M18 7q0 7-6 7t-6 3" />
+          <circle cx="6" cy="5" r="2.5" />
+          <circle cx="18" cy="5" r="2.5" />
+          <circle cx="6" cy="19" r="2.5" />
+        </symbol>
+        <symbol id="screen" viewBox="0 0 24 24">
+          <rect x="2" y="4" width="20" height="13" rx="2" />
+          <path d="M12 17v4m-5 0h10" />
+        </symbol>
+      </defs>
+    </svg>
+    <a class="skip" href="#main">Skip to game</a>
+    <header>
+      <div class="wrap bar">
+        <a class="brand" href="#home"><img src="mark.svg" alt="" />Open Fighter Labs</a>
+        <nav id="nav" aria-label="Main">
+          <a href="#home" aria-current="location">Home</a><a href="#fighters">Fighters</a
+          ><a href="#lab">The Lab</a><a href="#community">Community</a>
+        </nav>
+        <a class="github" href="https://github.com/open-fighter-labs"
+          ><svg><use href="#git" /></svg> GitHub <svg><use href="#external" /></svg
+        ></a>
+        <button class="menu" aria-expanded="false" aria-controls="nav" aria-label="Navigation menu">
+          <svg><path d="M3 6H21M3 12H21M3 18H21" /></svg>
+        </button>
+      </div>
+    </header>
+    <main id="main">
+      <section class="hero" aria-labelledby="title">
+        <div class="art">
+          <img
+            src="media/cover.webp"
+            alt="Arin Vale and Tavi Rook face off in front of a blazing doorway."
+            fetchpriority="high"
+          />
+          <div id="sparks"></div>
+        </div>
+        <div class="wrap">
+          <div class="eyebrow"><i></i>Featured game</div>
+          <h1 id="title"><span>The Open</span> <span>Door</span></h1>
+          <p>Arin got the medal. Tavi saved his life.<br />Now they face each other in the ring.</p>
+          <div class="actions">
+            <a class="btn" href="play/index.html?mode=cpu"
+              ><svg><use href="#gamepad" /></svg>Play now</a
+            ><button class="btn ghost" id="watch">
+              <svg><use href="#play" /></svg>Watch opening
+            </button>
+          </div>
+          <ul class="meta">
+            <li>
+              <svg><use href="#screen" /></svg>Browser
+            </li>
+            <li>
+              <svg><use href="#group" /></svg>1–2 players
+            </li>
+            <li>
+              <svg><use href="#branch" /></svg>4 endings
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="wrap section" id="fighters">
+        <div class="heading">
+          <h2>Meet the fighters</h2>
+          <div class="rule"></div>
+          <a class="link" href="play/index.html?mode=watch"
+            ><svg><use href="#play" /></svg> Watch CPU battle</a
+          >
+        </div>
+        <div id="roster"></div>
+        <noscript>Enable JavaScript to preview fighters and play.</noscript>
+      </section>
+      <section class="wrap section" id="lab">
+        <div class="heading">
+          <h2>Inside the Lab</h2>
+          <div class="rule"></div>
+          <a class="link" href="https://github.com/orgs/open-fighter-labs/repositories"
+            >All repositories <svg><use href="#external" /></svg
+          ></a>
+        </div>
+        <div class="projects">
+          <article>
+            <a
+              href="https://open-fighter-labs.github.io/character-engine/#lab"
+              class="visual build"
+              aria-label="Try Character Engine’s Move Lab"
+              ><img src="media/renzo.webp" loading="lazy" alt="Renzo in guard" /><img
+                src="media/renzo.webp"
+                loading="lazy"
+                alt="" /><img src="media/renzo.webp" loading="lazy" alt=""
+            /></a>
+            <h3>Build a fighter</h3>
+            <p>
+              Scrub through Renzo’s jab in Character Engine. Reveal his skeleton and see how each joint moves.
+            </p>
+            <a href="https://open-fighter-labs.github.io/character-engine/#lab" class="link"
+              >Open Move Lab <svg><use href="#external" /></svg
+            ></a>
+          </article>
+          <article>
+            <a
+              class="visual"
+              href="https://github.com/open-fighter-labs/fightcheck/blob/main/docs/tutorials/tavi.md"
+              aria-label="Open Tavi’s FightCheck tutorial"
+              ><img
+                src="media/throw.jpg"
+                loading="lazy"
+                alt="Tavi disappears during a throw, then stays visible after a repair"
+            /></a>
+            <h3>Catch a missing sprite</h3>
+            <p>
+              Tavi vanishes mid-throw. Follow the FightCheck report to the missing frames and see the fix in
+              IKEMEN GO.
+            </p>
+            <a
+              href="https://github.com/open-fighter-labs/fightcheck/blob/main/docs/tutorials/tavi.md"
+              class="link"
+              >See the repair <svg><use href="#external" /></svg
+            ></a>
+          </article>
+          <article>
+            <a href="play/index.html?mode=story" class="visual"
+              ><img src="media/decision.jpg" loading="lazy" alt="Play the medal decision in Story mode"
+            /></a>
+            <h3>Change the ending</h3>
+            <p>
+              Who won the fight? What did Arin do with the medal? Story Director turns those two answers into
+              four endings.
+            </p>
+            <a href="play/index.html?mode=story" class="link"
+              >Play story mode <svg><use href="#right" /></svg
+            ></a>
+          </article>
+        </div>
+      </section>
+      <section id="community">
+        <div class="wrap">
+          <div>
+            <h2>Join Open Fighter Labs</h2>
+            <p>Bring a fighter, share a fix, or help build the next story.</p>
+          </div>
+          <a class="btn" href="https://github.com/open-fighter-labs"
+            ><svg><use href="#git" /></svg>Visit GitHub</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a class="brand" href="#home"><img src="mark.svg" alt="" />Open Fighter Labs</a>
+      <div>
+        <a href="https://github.com/open-fighter-labs/three-fighter">Three-Fighter</a
+        ><a href="https://github.com/open-fighter-labs/character-engine">Character Engine</a
+        ><a href="https://github.com/open-fighter-labs/fightcheck">FightCheck</a
+        ><a href="https://github.com/open-fighter-labs/story-director">Story Director</a
+        ><a href="https://github.com/open-fighter-labs/Ikemen-GO">IKEMEN GO fork</a
+        ><a href="NOTICE.txt">Credits</a>
+      </div>
+    </footer>
+    <dialog id="film" aria-labelledby="film-title">
+      <div class="top">
+        <h3 id="film-title">The Open Door <small>Opening</small></h3>
+        <button class="close" aria-label="Close opening">
+          <svg><use href="#close" /></svg>
+        </button>
+      </div>
+      <video playsinline controls poster="media/opening.jpg" preload="none">
+        <track kind="captions" srclang="en" label="English" src="play/story/opening.vtt" default />
+      </video>
+      <div class="bottom">
+        <span>Chapter 01 &nbsp; / &nbsp; The medal</span
+        ><a class="btn" href="play/index.html?mode=story"
+          >Play story <svg><use href="#right" /></svg
+        ></a>
+      </div>
+    </dialog>
+    <dialog id="profile" aria-labelledby="fighter-name">
+      <div class="top">
+        <span class="eyebrow" id="count"></span
+        ><button class="close" aria-label="Close fighter">
+          <svg><use href="#close" /></svg>
+        </button>
+      </div>
+      <div class="bio">
+        <video muted loop playsinline controls aria-label="Combat demonstration"></video>
+        <div class="stats">
+          <h3 id="fighter-name"></h3>
+          <p id="style"></p>
+          <dl>
+            <dt>Signature</dt>
+            <dd id="signature"></dd>
+            <dt>Power up</dt>
+            <dd id="power"></dd>
+          </dl>
+        </div>
+      </div>
+      <div class="bottom">
+        <div class="cycle">
+          <button aria-label="Previous fighter">
+            <svg><use href="#right" /></svg></button
+          ><button aria-label="Next fighter">
+            <svg><use href="#right" /></svg>
+          </button>
+        </div>
+        <a class="btn" id="choose"
+          ><svg><use href="#gamepad" /></svg><span></span
+        ></a>
+      </div>
+    </dialog>
+  </body>
+</html>
