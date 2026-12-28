@@ -20,7 +20,7 @@ const url = process.argv[2] || 'http://127.0.0.1:3000/';
         performance.getEntriesByType('resource').some((r) => /\.(mp4|zip)$/.test(r.name)),
       )),
     );
-    for (const width of [1440, 1024, 920, 831, 768, 761, 390, 320]) {
+    for (const width of [1440, 1151, 1024, 981, 920, 831, 768, 761, 390, 320]) {
       await page.setViewportSize({ width, height: 960 });
       await page.locator('#proving-grounds').evaluate((el) => el.scrollIntoView());
       const overflow = await page.evaluate(() =>
@@ -36,7 +36,11 @@ const url = process.argv[2] || 'http://127.0.0.1:3000/';
       if (process.env.SAVE_REVIEW && [1440, 390].includes(width))
         await page.screenshot({ path: process.env.SAVE_REVIEW + width + '.jpg' });
     }
+    for (const route of ['', '#tavi', '#genpaku', '#guide']) {
+      assert.equal(await page.locator('#fightcheck a[href="fightcheck/' + route + '"]').count(), 1);
+    }
     await page.click('.menu');
+    assert(await page.locator('nav a[href="fightcheck/"]').isVisible());
     await page.click('nav a[href="#proving-grounds"]');
     for (const id of ['arin-09', 'arin-08', 'arin-05', 'tavi']) {
       await page.click('[data-clip="' + id + '"]');

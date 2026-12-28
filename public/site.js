@@ -16,7 +16,7 @@ document.addEventListener('keydown', (event) => {
   }
 });
 function updateNav() {
-  const links = Array.from(nav.children);
+  const links = Array.from(nav.querySelectorAll('a[href^="#"]'));
   let current = links.filter((link) => $(link.hash).getBoundingClientRect().top <= innerHeight * 0.35).at(-1);
   if (scrollY + innerHeight >= document.documentElement.scrollHeight - 3) current = links.at(-1);
   for (const link of links) {

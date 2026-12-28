@@ -14,6 +14,10 @@ Open **Create with AI** on the homepage. The prompt builders work locally. Visit
 
 The draft conversion follows Story Director’s two-player browser format and assigns the roster kits in the same order as its draft compiler. Run its review and text duel commands against a downloaded sample after changing the draft structure.
 
+## FightCheck
+
+[Scan a fighter](https://open-fighter-labs.github.io/fightcheck/) or jump to [Tavi](https://open-fighter-labs.github.io/fightcheck/#tavi) and [Genpaku](https://open-fighter-labs.github.io/fightcheck/#genpaku). The [FightCheck repository](https://github.com/open-fighter-labs/fightcheck) deploys the scanner and the embedded video to its own Pages path. A local homepage server needs that release’s FightCheck.html served as /fightcheck/index.html to follow those links.
+
 ## Proving Grounds
 
 Open `#proving-grounds` to review three uncut rounds from Arin’s CPU level 8 run and Tavi’s throw comparison. The six-fighter report records one round per fighter before Tavi’s repair. The two ten-fight benchmarks are separate tests. The original author field in each desktop pack is preserved so the six file hashes match the archived benchmark.

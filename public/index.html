@@ -73,7 +73,7 @@
         <a class="brand" href="#home"><img src="mark.svg" alt="" />Open Fighter Labs</a>
         <nav id="nav" aria-label="Main">
           <a href="#home" aria-current="location">Home</a><a href="#fighters">Fighters</a
-          ><a href="#create">Create with AI</a><a href="#proving-grounds">Proving Grounds</a><a href="#lab">The Lab</a><a href="#community">Community</a>
+          ><a href="#create">Create with AI</a><a href="#proving-grounds">Proving Grounds</a><a href="fightcheck/">FightCheck</a><a href="#lab">The Lab</a><a href="#community">Community</a>
         </nav>
         <a class="github" aria-label="Open Fighter Labs on GitHub" href="https://github.com/open-fighter-labs"
           ><svg><use href="#git" /></svg> GitHub <svg><use href="#external" /></svg
@@ -222,7 +222,7 @@ A rooftop courier with silver twists, a cobalt coat and taped fists. A boxer who
                   <a
                     target="_blank"
                     rel="noopener noreferrer"
-                    href="https://github.com/open-fighter-labs/fightcheck"
+                    href="fightcheck/"
                     >FightCheck</a
                   >
                   and test a match in IKEMEN GO.
@@ -447,6 +447,20 @@ python3 -m story_director --file private/story.json duel --controllers human cpu
             </div>
           </div>
         </div>
+        <article class="scan-callout" id="fightcheck" aria-labelledby="scan-title">
+          <div>
+            <span class="eyebrow">FightCheck &nbsp; / &nbsp; v0.2.0</span>
+            <h3 id="scan-title">Will your fighter disappear mid-throw?</h3>
+            <p>Drop an extracted MUGEN or IKEMEN GO folder into the browser scanner. Inspect sprites and trace
+              missing frames to the exact AIR line. Your files stay on your device.</p>
+            <div class="scan-lessons">
+              <a href="fightcheck/#tavi">Tavi’s invisible throw</a>
+              <a href="fightcheck/#genpaku"><svg aria-hidden="true"><use href="#play" /></svg>Genpaku’s three effects · 0:23</a>
+              <a href="fightcheck/#guide">How to scan</a>
+            </div>
+          </div>
+          <a class="btn" href="fightcheck/">Scan a fighter <svg aria-hidden="true"><use href="#right" /></svg></a>
+        </article>
         <div class="bench">
           <h3>Try the tested fighters</h3>
           <p>Each fighter faced Kung Fu Man ten times at CPU level 8, five on each side. These results cover one matchup.</p>
@@ -467,7 +481,7 @@ python3 -m story_director --file private/story.json duel --controllers human cpu
               <code>od_tavi</code> into <code>chars/</code>. Add the folder name on a line under
               <code>[Characters]</code> in <code>data/select.def</code>. Restart the game and pick Kung Fu Man as P1.</p>
             <p>In training, stand close, hold forward and press Y to throw. Watch your fighter through the lift,
-              release and landing. <a href="https://github.com/open-fighter-labs/fightcheck/blob/main/docs/tutorials/tavi.md">Follow the FightCheck tutorial</a>.</p>
+              release and landing. <a href="fightcheck/#tavi">Follow the FightCheck tutorial</a>.</p>
           </details>
           <details>
             <summary>Why did Tavi win a fight but disappear during a throw?</summary>
@@ -510,7 +524,7 @@ python3 -m story_director --file private/story.json duel --controllers human cpu
           <article>
             <a
               class="visual"
-              href="https://github.com/open-fighter-labs/fightcheck/blob/main/docs/tutorials/tavi.md"
+              href="fightcheck/#tavi"
               aria-label="Open Tavi’s FightCheck tutorial"
               ><img
                 src="media/throw.jpg"
@@ -523,7 +537,7 @@ python3 -m story_director --file private/story.json duel --controllers human cpu
               IKEMEN GO.
             </p>
             <a
-              href="https://github.com/open-fighter-labs/fightcheck/blob/main/docs/tutorials/tavi.md"
+              href="fightcheck/#tavi"
               class="link"
               >See the repair <svg><use href="#external" /></svg
             ></a>
